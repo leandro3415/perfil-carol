@@ -357,7 +357,7 @@
         "hearts": "23.1k"
       },
       "vipLocked": false,
-      "video": "",
+      "video": "https://ksseeadjghthpeqefdub.supabase.co/storage/v1/object/public/MIDIAS%20HOT/VIDIO-001.mp4",
       "poster": ""
     },
     {
@@ -415,7 +415,7 @@
     {
       "type": "video",
       "thumb": "Feed teaser/teaser-36.jpg",
-      "thumbFallback": "https://ksseeadjghthpeqefdub.supabase.co/storage/v1/object/public/MIDIAS%20HOT/Captura%20de%20tela%202026-03-12%20211532.png",
+      "thumbFallback": "",
       "handle": "@carolzinha",
       "metrics": {
         "views": "11.1K",
