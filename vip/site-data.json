@@ -347,7 +347,7 @@
       "full": "Feed teaser/teaser-29.jpg"
     },
     {
-      "type": "image",
+      "type": "video",
       "thumb": "Feed teaser/teaser-30.jpg",
       "thumbFallback": "https://ksseeadjghthpeqefdub.supabase.co/storage/v1/object/public/MIDIAS%20HOT/VIDIO-001.mp4",
       "handle": "@carolzinha",
@@ -357,7 +357,8 @@
         "hearts": "23.1k"
       },
       "vipLocked": false,
-      "full": "Feed teaser/teaser-30.jpg"
+      "video": "",
+      "poster": ""
     },
     {
       "type": "image",
